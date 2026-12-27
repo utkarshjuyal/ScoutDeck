@@ -230,7 +230,7 @@ This approach ensures that the frontend works with a consistent data structure a
 
 Initial development will prioritize a manageable league and player dataset, with the architecture designed to accommodate broader coverage later.
 
-##🔐 Authentication & Security
+## Authentication & Security
 
 - Player statistics and general platform browsing are intended to remain publicly accessible.
 - Authentication will be required for accessing the Gemini-powered AI scouting assistant.
