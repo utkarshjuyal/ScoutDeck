@@ -1,4 +1,4 @@
-# ScoutDeck ⚽
+# ScoutDeck 
 ### Football Intelligence & AI-Assisted Scouting Platform
 
 ScoutDeck is a full-stack football intelligence platform designed to simplify player discovery, performance analysis, and scouting. It combines structured football statistics, interactive player comparisons, and Google's Gemini AI to help users evaluate football players and generate data-driven scouting reports.
@@ -7,13 +7,13 @@ The platform aims to make football data more accessible and transform raw player
 
 ---
 
-## 🎯 Project Objective
+##  Project Objective
 
 The objective of ScoutDeck is to develop a centralized platform where users can explore football players, analyze their performances, compare players across key statistical metrics, and generate AI-assisted scouting reports.
 
 Rather than overwhelming users with raw statistics, ScoutDeck focuses on presenting football data through an intuitive interface and translating it into actionable scouting insights.
 
-## ✨ Core Features
+##  Core Features
 
 ### 1. Player Database & Profiles
 - Explore football players through a centralized player database.
@@ -38,7 +38,7 @@ Rather than overwhelming users with raw statistics, ScoutDeck focuses on present
 
 AI-generated reports will be grounded in the available player data, with missing information acknowledged rather than treated as fact.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -55,7 +55,7 @@ AI-generated reports will be grounded in the available player data, with missing
 | API Testing | Postman |
 | Version Control | Git & GitHub |
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ScoutDeck follows a full-stack client-server architecture.
 
@@ -79,7 +79,7 @@ ScoutDeck follows a full-stack client-server architecture.
 - Receives structured player statistics from the backend.
 - Generates contextual scouting reports and analytical observations.
 
-## 📊 Football Data Integration
+##  Football Data Integration
 
 ScoutDeck will initially use **API-Football** as its primary external football data provider.
 
@@ -89,14 +89,14 @@ This approach ensures that the frontend works with a consistent data structure a
 
 Initial development will prioritize a manageable league and player dataset, with the architecture designed to accommodate broader coverage later.
 
-## 🔐 Authentication & Security
+##  Authentication & Security
 
 - Player statistics and general platform browsing are intended to remain publicly accessible.
 - Authentication will be required for accessing the Gemini-powered AI scouting assistant.
 - API credentials and sensitive environment variables will remain server-side.
 - Backend validation and secure API communication will be implemented throughout development.
 
-## 🚀 Development Roadmap
+##  Development Roadmap
 
 | Phase | Focus |
 |---|---|
@@ -107,7 +107,7 @@ Initial development will prioritize a manageable league and player dataset, with
 | Phase 5 | Gemini AI integration and scouting reports |
 | Phase 6 | Testing, optimization and deployment |
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 The initial release will focus on delivering a reliable football analytics and AI-assisted scouting experience.
 
@@ -121,14 +121,14 @@ Potential future extensions include:
 
 These are future possibilities and are not part of the current MVP scope.
 
-## 🎯 Intended Users
+##  Intended Users
 
 - Football scouts and recruitment professionals.
 - Football analysts and coaches.
 - Sports technology enthusiasts.
 - Football fans interested in statistical analysis and player evaluation.
 
-## 👨‍💻 Project Information
+##  Project Information
 
 **Project:** ScoutDeck  
 **Category:** Full-Stack Development | Artificial Intelligence | Sports Analytics  
@@ -139,7 +139,7 @@ These are future possibilities and are not part of the current MVP scope.
 
 *ScoutDeck — Turning Football Data into Scouting Intelligence.*
 
-# ScoutDeck ⚽
+# ScoutDeck 
 ### Football Intelligence & AI-Assisted Scouting Platform
 
 ScoutDeck is a full-stack football intelligence platform designed to simplify player discovery, performance analysis, and scouting. It combines structured football statistics, interactive player comparisons, and Google's Gemini AI to help users evaluate football players and generate data-driven scouting reports.
@@ -148,13 +148,13 @@ The platform aims to make football data more accessible and transform raw player
 
 ---
 
-## 🎯 Project Objective
+##  Project Objective
 
 The objective of ScoutDeck is to develop a centralized platform where users can explore football players, analyze their performances, compare players across key statistical metrics, and generate AI-assisted scouting reports.
 
 Rather than overwhelming users with raw statistics, ScoutDeck focuses on presenting football data through an intuitive interface and translating it into actionable scouting insights.
 
-## ✨ Core Features
+##  Core Features
 
 ### 1. Player Database & Profiles
 - Explore football players through a centralized player database.
@@ -179,7 +179,7 @@ Rather than overwhelming users with raw statistics, ScoutDeck focuses on present
 
 AI-generated reports will be grounded in the available player data, with missing information acknowledged rather than treated as fact.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -196,7 +196,7 @@ AI-generated reports will be grounded in the available player data, with missing
 | API Testing | Postman |
 | Version Control | Git & GitHub |
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ScoutDeck follows a full-stack client-server architecture.
 
@@ -220,7 +220,7 @@ ScoutDeck follows a full-stack client-server architecture.
 - Receives structured player statistics from the backend.
 - Generates contextual scouting reports and analytical observations.
 
-## 📊 Football Data Integration
+##  Football Data Integration
 
 ScoutDeck will initially use **API-Football** as its primary external football data provider.
 
@@ -230,25 +230,14 @@ This approach ensures that the frontend works with a consistent data structure a
 
 Initial development will prioritize a manageable league and player dataset, with the architecture designed to accommodate broader coverage later.
 
-## 🔐 Authentication & Security
+##🔐 Authentication & Security
 
 - Player statistics and general platform browsing are intended to remain publicly accessible.
 - Authentication will be required for accessing the Gemini-powered AI scouting assistant.
 - API credentials and sensitive environment variables will remain server-side.
 - Backend validation and secure API communication will be implemented throughout development.
-
-## 🚀 Development Roadmap
-
-| Phase | Focus |
-|---|---|
-| Phase 1 | Project setup, backend architecture and database integration |
-| Phase 2 | Football data integration and player database |
-| Phase 3 | Player profiles, search and statistical dashboards |
-| Phase 4 | Player comparison and analytics |
-| Phase 5 | Gemini AI integration and scouting reports |
-| Phase 6 | Testing, optimization and deployment |
-
-## 🔮 Future Enhancements
+ 
+##  Future Enhancements
 
 The initial release will focus on delivering a reliable football analytics and AI-assisted scouting experience.
 
@@ -262,20 +251,12 @@ Potential future extensions include:
 
 These are future possibilities and are not part of the current MVP scope.
 
-## 🎯 Intended Users
+##  Intended Users
 
 - Football scouts and recruitment professionals.
 - Football analysts and coaches.
 - Sports technology enthusiasts.
 - Football fans interested in statistical analysis and player evaluation.
-
-## 👨‍💻 Project Information
-
-**Project:** ScoutDeck  
-**Category:** Full-Stack Development | Artificial Intelligence | Sports Analytics  
-**Duration:** 10-Week Winter Internship Project  
-**Development Approach:** Minimum Viable Product (MVP)
-
 ---
 
 *ScoutDeck — Turning Football Data into Scouting Intelligence.*
