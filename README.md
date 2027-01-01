@@ -260,4 +260,8 @@ These are future possibilities and are not part of the current MVP scope.
 ---
 
 *ScoutDeck — Turning Football Data into Scouting Intelligence.*
+
+
+
+
 **Setup coming soon**
